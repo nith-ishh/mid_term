@@ -1,1 +1,40 @@
+# Resume Data - save as resume.yml or _data/resume.yml
+name: "Alex Smith"
+title: "Full Stack Developer"
+contact:
+  email: "alex.smith@email.com"
+  phone: "+1-555-0123"
+  website: "https://alexsmith.dev"
+  location: "New York, NY"
+  linkedin: "://linkedin.com"
+  github: "://github.com"
+
+summary: >
+  Passionate developer with 5+ years of experience building scalable 
+  web applications. Specialist in containerization and CI/CD pipelines.
+
+skills:
+  frontend: ["React", "TypeScript", "Tailwind CSS"]
+  backend: ["Node.js", "Python", "PostgreSQL"]
+  tools: ["Docker", "Kubernetes", "AWS", "Git"]
+
+experience:
+  - company: "Tech Solutions Inc."
+    role: "Senior Developer"
+    period: "2021 - Present"
+    description: "Led the migration of legacy services to Docker containers."
+  - company: "Web Startups Co."
+    role: "Junior Developer"
+    period: "2018 - 2021"
+    description: "Developed responsive UI components and optimized API performance."
+
+education:
+  - school: "University of Technology"
+    degree: "B.S. in Computer Science"
+    year: "2018"
+
+projects:
+  - name: "Portfolio Website"
+    description: "A Dockerized static site deployed via GitHub Actions."
+    link: "https://://github.com/resume"
 
